@@ -2,7 +2,6 @@ package com.aws.deploy;
 
 import org.springframework.web.bind.annotation.*;
 
-
 @RestController
 @RequestMapping("/aws/api")
 public class AWSControllerTest {
